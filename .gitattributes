@@ -1,0 +1,10 @@
+# Chuẩn hoá xuống dòng cho file văn bản (trong repo lưu LF, Windows tự đổi về CRLF khi checkout)
+* text=auto
+
+# File nhị phân: không đổi xuống dòng, không diff
+*.stl    binary
+*.FCStd  binary
+*.pkl    binary
+*.npz    binary
+*.png    binary
+*.jpg    binary

@@ -1,0 +1,35 @@
+# ---- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Mô hình đã học và dữ liệu CFD: để ở thư mục dữ liệu, không đưa lên repo
+du_lieu/
+*.pkl
+*.npz
+ket_qua/
+ket_qua_*/
+queue_results/
+
+# ---- File app xuất ra
+de_xuat_*.csv
+stl_luu/
+
+# ---- Thiết kế không công khai (giữ ở máy)
+TL74.FCStd
+*.FCBak
+
+# ---- Trình soạn thảo / hệ điều hành
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Cài đặt riêng của Claude Code
+.claude/settings.local.json
